@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="lxBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="52%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="lxGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="lxSilver" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#bfdbfe"/>
+    </linearGradient>
+  </defs>
+  <!-- Luxury Squircle Base -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#lxBg)"/>
+  <rect x="3.2" y="3.2" width="57.6" height="57.6" rx="13.8" fill="none" stroke="url(#lxGold)" stroke-width="1.6" stroke-opacity="0.75"/>
+  <!-- Architectural Hierarchy Connectors -->
+  <path d="M32 21 V31 M32 31 H19 V41 M32 31 H45 V41" fill="none" stroke="url(#lxSilver)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Top Crown Node (Gold) -->
+  <rect x="25" y="11" width="14" height="11" rx="3.5" fill="url(#lxGold)"/>
+  <!-- Bottom Left & Right Nodes (Crystal White-Blue) -->
+  <rect x="12" y="40" width="14" height="11" rx="3.5" fill="url(#lxSilver)"/>
+  <rect x="38" y="40" width="14" height="11" rx="3.5" fill="url(#lxSilver)"/>
+  <!-- Center Hub Jewel -->
+  <circle cx="32" cy="31" r="3.4" fill="url(#lxGold)"/>
+</svg>
